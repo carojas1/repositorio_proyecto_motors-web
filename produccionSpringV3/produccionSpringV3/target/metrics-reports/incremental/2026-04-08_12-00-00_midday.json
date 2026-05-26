@@ -1,0 +1,456 @@
+{
+  "metadata" : {
+    "timezone" : "America/Guayaquil",
+    "hostname" : "DESKTOP-5VRT32N",
+    "label" : "midday",
+    "report_type" : "incremental_snapshot",
+    "generated_at" : "2026-04-08T17:00:00.029135300Z",
+    "application_name" : "GMotors",
+    "application_version" : "1.0.0",
+    "server_uptime_seconds" : 6204
+  },
+  "period" : {
+    "date" : "2026-04-08",
+    "start_time" : "2026-04-08T05:00:00Z",
+    "end_time" : "2026-04-08T17:00:00.032696600Z",
+    "duration_seconds" : 43200
+  },
+  "notes" : [ ],
+  "schema_version" : "1.0",
+  "traffic_summary" : {
+    "total_requests" : 165,
+    "successful_requests" : 165,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "requests_per_second_avg" : 0.026593005652705982,
+    "requests_per_second_peak" : null
+  },
+  "endpoint_traffic" : [ {
+    "uri" : "/api/tipos",
+    "method" : "GET",
+    "requests" : 28,
+    "latency" : {
+      "avg_ms" : 10.74278925,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 28,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/productos",
+    "method" : "GET",
+    "requests" : 24,
+    "latency" : {
+      "avg_ms" : 42.64712508333333,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 24,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/registros/{idFactura}/detalles-factura",
+    "method" : "GET",
+    "requests" : 22,
+    "latency" : {
+      "avg_ms" : 6.295222727272727,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 22,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/registros",
+    "method" : "GET",
+    "requests" : 21,
+    "latency" : {
+      "avg_ms" : 67.46566185714285,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 21,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/registros/{id}",
+    "method" : "GET",
+    "requests" : 20,
+    "latency" : {
+      "avg_ms" : 8.8353901,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 20,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/registros/{id}/estado",
+    "method" : "PATCH",
+    "requests" : 8,
+    "latency" : {
+      "avg_ms" : 9.861062375,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 8,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/registros/{idRegistro}/factura",
+    "method" : "PUT",
+    "requests" : 8,
+    "latency" : {
+      "avg_ms" : 32.466874875,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 8,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/usuarios",
+    "method" : "GET",
+    "requests" : 5,
+    "latency" : {
+      "avg_ms" : 43.60808,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 5,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/motos/usuario/{idUsuario}",
+    "method" : "GET",
+    "requests" : 4,
+    "latency" : {
+      "avg_ms" : 8.700175,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 4,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/tipos/{id}",
+    "method" : "GET",
+    "requests" : 3,
+    "latency" : {
+      "avg_ms" : 7.007633333333334,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 3,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/usuarios/login",
+    "method" : "POST",
+    "requests" : 3,
+    "latency" : {
+      "avg_ms" : 179.35743333333335,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 3,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/registros",
+    "method" : "POST",
+    "requests" : 3,
+    "latency" : {
+      "avg_ms" : 37.24453333333333,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 3,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/quick-accounts/create",
+    "method" : "POST",
+    "requests" : 3,
+    "latency" : {
+      "avg_ms" : 86.62970033333333,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 3,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/tipos",
+    "method" : "OPTIONS",
+    "requests" : 2,
+    "latency" : {
+      "avg_ms" : 1.0454995,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 2,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/registros/buscar/nombre",
+    "method" : "GET",
+    "requests" : 2,
+    "latency" : {
+      "avg_ms" : 14.2712,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 2,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/usuarios/{id}/roles",
+    "method" : "GET",
+    "requests" : 2,
+    "latency" : {
+      "avg_ms" : 32.21955,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 2,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/registros",
+    "method" : "OPTIONS",
+    "requests" : 1,
+    "latency" : {
+      "avg_ms" : 1.2105,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 1,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/categorias",
+    "method" : "GET",
+    "requests" : 1,
+    "latency" : {
+      "avg_ms" : 20.3175,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 1,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/tipos/{id}",
+    "method" : "PUT",
+    "requests" : 1,
+    "latency" : {
+      "avg_ms" : 13.969599,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 1,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/tipos/{id}",
+    "method" : "OPTIONS",
+    "requests" : 1,
+    "latency" : {
+      "avg_ms" : 1.369799,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 1,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/tipos",
+    "method" : "POST",
+    "requests" : 1,
+    "latency" : {
+      "avg_ms" : 7.5268,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 1,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/usuarios/login",
+    "method" : "OPTIONS",
+    "requests" : 1,
+    "latency" : {
+      "avg_ms" : 5.1489,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 1,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/productos",
+    "method" : "OPTIONS",
+    "requests" : 1,
+    "latency" : {
+      "avg_ms" : 1.1506,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 1,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  } ],
+  "jvm_stats" : {
+    "memory" : {
+      "heap_used_avg_mb" : 4.8186187744140625,
+      "heap_used_peak_mb" : 4.8186187744140625,
+      "heap_max_mb" : -9.5367431640625E-7,
+      "heap_committed_mb" : 6.0,
+      "non_heap_used_avg_mb" : 25.5281982421875,
+      "non_heap_used_peak_mb" : 25.5281982421875
+    },
+    "threads" : {
+      "live_avg" : 27,
+      "live_peak" : 27,
+      "daemon_avg" : 22,
+      "started_total" : null
+    },
+    "classes" : {
+      "loaded" : 18888,
+      "unloaded" : 0
+    },
+    "garbage_collection" : {
+      "young_generation" : {
+        "count" : 4,
+        "total_time_ms" : 14,
+        "avg_time_ms" : 3.5
+      },
+      "old_generation" : {
+        "count" : 0,
+        "total_time_ms" : 0,
+        "avg_time_ms" : 0.0
+      }
+    }
+  },
+  "system_health" : {
+    "components" : { },
+    "overall_status" : "UP",
+    "uptime_seconds" : 0,
+    "uptime_human" : null
+  },
+  "top_errors" : [ ],
+  "performance_summary" : {
+    "fastest_endpoint" : {
+      "uri" : "/api/tipos",
+      "method" : "OPTIONS",
+      "requests" : null,
+      "avg_latency_ms" : 1.0454995
+    },
+    "slowest_endpoint" : {
+      "uri" : "/api/usuarios/login",
+      "method" : "POST",
+      "requests" : null,
+      "avg_latency_ms" : 179.35743333333335
+    },
+    "most_used_endpoint" : {
+      "uri" : "/api/tipos",
+      "method" : "GET",
+      "requests" : 28,
+      "avg_latency_ms" : null
+    }
+  }
+}

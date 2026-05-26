@@ -1,0 +1,360 @@
+{
+  "metadata" : {
+    "timezone" : "America/Guayaquil",
+    "hostname" : "DESKTOP-5VRT32N",
+    "label" : "midday",
+    "report_type" : "incremental_snapshot",
+    "generated_at" : "2026-04-17T17:00:00.013373Z",
+    "application_name" : "GMotors",
+    "application_version" : "1.0.0",
+    "server_uptime_seconds" : 10207
+  },
+  "period" : {
+    "date" : "2026-04-17",
+    "start_time" : "2026-04-17T05:00:00Z",
+    "end_time" : "2026-04-17T17:00:00.017901400Z",
+    "duration_seconds" : 43200
+  },
+  "notes" : [ ],
+  "schema_version" : "1.0",
+  "traffic_summary" : {
+    "total_requests" : 59,
+    "successful_requests" : 59,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "requests_per_second_avg" : 0.005779900601383963,
+    "requests_per_second_peak" : null
+  },
+  "endpoint_traffic" : [ {
+    "uri" : "/api/productos",
+    "method" : "GET",
+    "requests" : 18,
+    "latency" : {
+      "avg_ms" : 22.94923888888889,
+      "min_ms" : null,
+      "max_ms" : 42.7705,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 18,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/productos",
+    "method" : "POST",
+    "requests" : 10,
+    "latency" : {
+      "avg_ms" : 23.68187,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 10,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/categorias",
+    "method" : "GET",
+    "requests" : 4,
+    "latency" : {
+      "avg_ms" : 14.612275,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 4,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/usuarios/login",
+    "method" : "POST",
+    "requests" : 4,
+    "latency" : {
+      "avg_ms" : 140.599475,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 4,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/registros",
+    "method" : "GET",
+    "requests" : 3,
+    "latency" : {
+      "avg_ms" : 119.64823333333334,
+      "min_ms" : null,
+      "max_ms" : 90.1005,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 3,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/productos/{id}",
+    "method" : "PUT",
+    "requests" : 2,
+    "latency" : {
+      "avg_ms" : 43.16255,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 2,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/categorias",
+    "method" : "POST",
+    "requests" : 2,
+    "latency" : {
+      "avg_ms" : 11.2155,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 2,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/tipos",
+    "method" : "GET",
+    "requests" : 2,
+    "latency" : {
+      "avg_ms" : 23.06685,
+      "min_ms" : null,
+      "max_ms" : 24.0324,
+      "p50_ms" : 22.020096,
+      "p95_ms" : 23.068672,
+      "p99_ms" : 23.068672
+    },
+    "successful_requests" : 2,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/registros/{id}",
+    "method" : "GET",
+    "requests" : 2,
+    "latency" : {
+      "avg_ms" : 17.54905,
+      "min_ms" : null,
+      "max_ms" : 27.0799,
+      "p50_ms" : 7.86432,
+      "p95_ms" : 27.000832,
+      "p99_ms" : 27.000832
+    },
+    "successful_requests" : 2,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/registros/{idFactura}/detalles-factura",
+    "method" : "GET",
+    "requests" : 2,
+    "latency" : {
+      "avg_ms" : 16.8896,
+      "min_ms" : null,
+      "max_ms" : 28.3319,
+      "p50_ms" : 5.24288,
+      "p95_ms" : 29.097984,
+      "p99_ms" : 29.097984
+    },
+    "successful_requests" : 2,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/usuarios/{id}/roles",
+    "method" : "GET",
+    "requests" : 2,
+    "latency" : {
+      "avg_ms" : 32.40115,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 2,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/categorias",
+    "method" : "OPTIONS",
+    "requests" : 2,
+    "latency" : {
+      "avg_ms" : 1.9795,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 2,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/productos",
+    "method" : "OPTIONS",
+    "requests" : 2,
+    "latency" : {
+      "avg_ms" : 1.812,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 2,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/registros",
+    "method" : "OPTIONS",
+    "requests" : 1,
+    "latency" : {
+      "avg_ms" : 1.8835,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 1,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/productos/{id}",
+    "method" : "OPTIONS",
+    "requests" : 1,
+    "latency" : {
+      "avg_ms" : 1.948,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 1,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/productos/upload",
+    "method" : "POST",
+    "requests" : 1,
+    "latency" : {
+      "avg_ms" : 1548.0504,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 1,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  }, {
+    "uri" : "/api/usuarios/login",
+    "method" : "OPTIONS",
+    "requests" : 1,
+    "latency" : {
+      "avg_ms" : 16.3025,
+      "min_ms" : null,
+      "max_ms" : 0.0,
+      "p50_ms" : 0.0,
+      "p95_ms" : 0.0,
+      "p99_ms" : 0.0
+    },
+    "successful_requests" : 1,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "errors_by_status" : { }
+  } ],
+  "jvm_stats" : {
+    "memory" : {
+      "heap_used_avg_mb" : 4.3007659912109375,
+      "heap_used_peak_mb" : 4.3007659912109375,
+      "heap_max_mb" : -9.5367431640625E-7,
+      "heap_committed_mb" : 6.0,
+      "non_heap_used_avg_mb" : 22.2235107421875,
+      "non_heap_used_peak_mb" : 22.2235107421875
+    },
+    "threads" : {
+      "live_avg" : 27,
+      "live_peak" : 27,
+      "daemon_avg" : 22,
+      "started_total" : null
+    },
+    "classes" : {
+      "loaded" : 19509,
+      "unloaded" : 0
+    },
+    "garbage_collection" : {
+      "young_generation" : {
+        "count" : 4,
+        "total_time_ms" : 17,
+        "avg_time_ms" : 4.25
+      },
+      "old_generation" : {
+        "count" : 0,
+        "total_time_ms" : 0,
+        "avg_time_ms" : 0.0
+      }
+    }
+  },
+  "system_health" : {
+    "components" : { },
+    "overall_status" : "UP",
+    "uptime_seconds" : 0,
+    "uptime_human" : null
+  },
+  "top_errors" : [ ],
+  "performance_summary" : {
+    "fastest_endpoint" : {
+      "uri" : "/api/productos",
+      "method" : "OPTIONS",
+      "requests" : null,
+      "avg_latency_ms" : 1.812
+    },
+    "slowest_endpoint" : {
+      "uri" : "/api/productos/upload",
+      "method" : "POST",
+      "requests" : null,
+      "avg_latency_ms" : 1548.0504
+    },
+    "most_used_endpoint" : {
+      "uri" : "/api/productos",
+      "method" : "GET",
+      "requests" : 18,
+      "avg_latency_ms" : null
+    }
+  }
+}

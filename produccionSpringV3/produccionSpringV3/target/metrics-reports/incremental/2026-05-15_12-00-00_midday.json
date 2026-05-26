@@ -1,0 +1,73 @@
+{
+  "metadata" : {
+    "timezone" : "America/Guayaquil",
+    "hostname" : "DESKTOP-5VRT32N",
+    "label" : "midday",
+    "report_type" : "incremental_snapshot",
+    "generated_at" : "2026-05-15T17:00:00.041069900Z",
+    "application_name" : "GMotors",
+    "application_version" : "1.0.0",
+    "server_uptime_seconds" : 10192
+  },
+  "period" : {
+    "date" : "2026-05-15",
+    "start_time" : "2026-05-15T05:00:00Z",
+    "end_time" : "2026-05-15T17:00:00.045744600Z",
+    "duration_seconds" : 43200
+  },
+  "notes" : [ ],
+  "schema_version" : "1.0",
+  "traffic_summary" : {
+    "total_requests" : 0,
+    "successful_requests" : 0,
+    "error_requests" : 0,
+    "error_rate" : 0.0,
+    "requests_per_second_avg" : 0.0,
+    "requests_per_second_peak" : null
+  },
+  "endpoint_traffic" : [ ],
+  "jvm_stats" : {
+    "memory" : {
+      "heap_used_avg_mb" : 8.0,
+      "heap_used_peak_mb" : 8.0,
+      "heap_max_mb" : -9.5367431640625E-7,
+      "heap_committed_mb" : 50.0,
+      "non_heap_used_avg_mb" : 17.09130859375,
+      "non_heap_used_peak_mb" : 17.09130859375
+    },
+    "threads" : {
+      "live_avg" : 27,
+      "live_peak" : 27,
+      "daemon_avg" : 22,
+      "started_total" : null
+    },
+    "classes" : {
+      "loaded" : 17295,
+      "unloaded" : 0
+    },
+    "garbage_collection" : {
+      "young_generation" : {
+        "count" : 1,
+        "total_time_ms" : 45,
+        "avg_time_ms" : 45.0
+      },
+      "old_generation" : {
+        "count" : 0,
+        "total_time_ms" : 0,
+        "avg_time_ms" : 0.0
+      }
+    }
+  },
+  "system_health" : {
+    "components" : { },
+    "overall_status" : "UP",
+    "uptime_seconds" : 0,
+    "uptime_human" : null
+  },
+  "top_errors" : [ ],
+  "performance_summary" : {
+    "fastest_endpoint" : null,
+    "slowest_endpoint" : null,
+    "most_used_endpoint" : null
+  }
+}
